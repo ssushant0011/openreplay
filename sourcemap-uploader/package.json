@@ -14,14 +14,14 @@
   ],
   "license": "MIT",
   "devDependencies": {
-    "eslint": "^9.15.0",
+    "eslint": "^10.0.1",
     "eslint-config-prettier": "^9.1.0",
     "eslint-plugin-prettier": "^5.2.1",
     "prettier": "^3.3.3"
   },
   "dependencies": {
     "argparse": "^2.0.1",
-    "glob": "^8.0.3",
+    "glob": "^13.0.6",
     "glob-promise": "^6.0.7"
   }
 }
