@@ -57,7 +57,7 @@
     "import": "^0.0.6",
     "jest-environment-jsdom": "^29.5.0",
     "js-untar": "^2.0.0",
-    "jspdf": "^2.5.1",
+    "jspdf": "^4.2.0",
     "lottie-react": "^2.4.0",
     "lucide-react": "0.454.0",
     "luxon": "^3.5.0",
@@ -160,7 +160,7 @@
     "ts-jest": "^29.0.5",
     "ts-node": "^10.7.0",
     "typescript": "^4.6.4",
-    "webpack": "^5.96.0",
+    "webpack": "^5.104.1",
     "webpack-cli": "^5.1.4",
     "webpack-dev-server": "^5.1.0",
     "yarn": "^1.22.22"
