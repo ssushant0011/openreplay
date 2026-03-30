@@ -5090,12 +5090,12 @@ __metadata:
   linkType: hard
 
 "brace-expansion@npm:^1.1.7":
-  version: 1.1.11
-  resolution: "brace-expansion@npm:1.1.11"
+  version: 1.1.13
+  resolution: "brace-expansion@npm:1.1.13"
   dependencies:
     balanced-match: "npm:^1.0.0"
     concat-map: "npm:0.0.1"
-  checksum: 10c1/9398c8efb649b330f4cf3a8f4b2a8b08a3831e2e97118cfab56c3bc5be9d92ddc5205eb31912ebbb639090f51585d7b8f9f291537183f321d5ddd9a7465fddb0
+  checksum: 10c1/2e03527902107a74efd6038e01f5381edf35f6e6128d704a69df0803de5413142e9d0505854fcb3451782f59389a9eb0532ad5f9b7f4af7324a8dd517ed5ead3
   languageName: node
   linkType: hard
 
@@ -6861,9 +6861,9 @@ __metadata:
   linkType: hard
 
 "dompurify@npm:^2.5.4":
-  version: 2.5.8
-  resolution: "dompurify@npm:2.5.8"
-  checksum: 10c1/0f108b9523b9f7a59883a9c65f2936973e15c67fbe4c01510109a8d523e47a74ddd5e0d0684c4bbdba96ac4c7fc3186da2f60c1451825ae7d80f238ee1e08f36
+  version: 2.5.9
+  resolution: "dompurify@npm:2.5.9"
+  checksum: 10c1/8d846c4c6fc3eec9d26fc542d66dee9be248f2950a7e90b8c5b83d030b07c7635154941aff2dc830747e58da5f650d2ee3f4b73c8dad392745b6c1026ecc492e
   languageName: node
   linkType: hard
 
@@ -11673,9 +11673,9 @@ __metadata:
   linkType: hard
 
 "node-forge@npm:^1":
-  version: 1.3.1
-  resolution: "node-forge@npm:1.3.1"
-  checksum: 10c1/5cab47f6f560f52d827fb24cb77eebb137efdaa61e96ff04f29c7ad34da579cd4ffd8eacc89fc8601fff845284d390692ee0334d373c05d9d75abc8f5a9d1e61
+  version: 1.4.0
+  resolution: "node-forge@npm:1.4.0"
+  checksum: 10c1/820ee98cd277626f2eee784ae6f6a34009b556a287ba8f12801fd16d3ee6d653c4ac9ed642d52822b29c5fcd294fe09daaa967e983c646e078f5aa170b1e257a
   languageName: node
   linkType: hard
 
@@ -17395,9 +17395,9 @@ __metadata:
   linkType: hard
 
 "yaml@npm:^1.10.0":
-  version: 1.10.2
-  resolution: "yaml@npm:1.10.2"
-  checksum: 10c1/dc98f3cdd7768519d991f14c4e8e5a7d36196016f561589ae1bf1c976631e5101a513fb9abd96a4f5a3406fa242fbd1c1315c675723b81d068f79818a248e98a
+  version: 1.10.3
+  resolution: "yaml@npm:1.10.3"
+  checksum: 10c1/0603dbf0397bfafe539747aeb65221917d2fdee428535620320e08d48d50cdd70c7d575a38133b2cf3dbc821e51d63f91e9c5f76a9c6757dff13e5f67f66f532
   languageName: node
   linkType: hard
 
